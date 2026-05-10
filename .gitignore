@@ -1,0 +1,12 @@
+# Python Environment
+venv/
+__pycache__/
+
+# AI Deep Learning Models
+*.onnx
+
+# Leftover Zip Archives
+*.zip
+
+# Mac System Files (Just in case!)
+.DS_Store
